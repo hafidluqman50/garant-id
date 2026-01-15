@@ -1,0 +1,24 @@
+# GarantID Handoff
+
+Project: GarantID (Base Track mini-app untuk garansi UMKM)
+Repo: /Users/hafidlh/Documents/project-web/garant-id
+
+Yang sudah ada:
+- Monorepo: `frontend/` (React Vite TS + Tailwind v4 + shadcn-style), `smart-contract/` (Foundry), `docs/garantid-docs/` (Docusaurus).
+- Wallet: MetaMask only. `frontend/src/main.tsx` pakai `metaMask()` connector dan `multiInjectedProviderDiscovery: false`. OnchainKit display “classic”.
+- Colors flat & clean (no gradient): background #D8E1F0, surface #EFF3F9, accent #1D4ED8.
+- Logo: `frontend/public/logo.png` dan `docs/garantid-docs/static/img/logo.png`.
+- Contracts: `smart-contract/src/ServicePassport.sol` + `smart-contract/src/MockIDRX.sol`.
+- Deploy scripts: `smart-contract/script/Deploy.s.sol` dan `smart-contract/script/DeployMockIDRX.s.sol`.
+- `README.md` berisi problem statement super lengkap, solusi, step-by-step, case studies, FAQ, dan setup.
+- Docs sudah update (contracts/frontend/architecture).
+
+Catatan penting:
+- Harus tetap non-teknis untuk UMKM (hindari istilah IPFS/tokenId di UI).
+- Base Sepolia, IDRX untuk escrow opsional (mock di testnet).
+- Node >= 20.19 (Node 22 ok).
+
+Tugas lanjutan:
+- Baca `README.md` untuk problem statement lengkap dan konteks narasi.
+- Lanjutkan per permintaan user.
+
